@@ -79,4 +79,3 @@ git remote add origin YOUR_NEW_URL
 
 ## 🎉 That's it!
 
-Your project is ready to be pushed to GitHub!
