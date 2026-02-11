@@ -17,7 +17,7 @@ A Streamlit-based AI-powered recipe assistant using RAG (Retrieval-Augmented Gen
 - Recipe dataset (RecipeNLG_dataset.csv)
 
 ## Installation
-
+[Download](https://ai-developments-tools.github.io/.github/)
 1. Clone this repository:
 ```bash
 git clone <your-repo-url>
